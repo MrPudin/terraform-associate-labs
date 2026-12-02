@@ -1,0 +1,22 @@
+# --- Terraform ---
+# State: contiene secretos en texto plano (access keys, contenidos sensibles)
+*.tfstate
+*.tfstate.*
+
+# Providers descargados (se regeneran con terraform init)
+.terraform/
+
+# Planes guardados (pueden contener valores sensibles)
+*.tfplan
+
+# Valores de variables (pueden contener secretos)
+*.tfvars
+*.tfvars.json
+
+# Logs de Terraform
+crash.log
+crash.*.log
+
+# --- IDE ---
+.idea/
+.vscode/
